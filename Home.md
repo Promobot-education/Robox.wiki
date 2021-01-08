@@ -11,4 +11,6 @@
 * Сервопривод
 * Датчик расстояния
 
-:information_source: Подробнее о наборе можно узнать в [Руководстве пользователя](https://github.com/Promobot-education/robox/blob/master/docs/Robox_manual.pdf)
+:information_source: Подробнее о наборе можно узнать в [Руководстве пользователя Robobox](https://github.com/Promobot-education/robox/blob/master/docs/Robox_manual.pdf)
+
+:information_source: Подробнее о работе с набором можно узнать в [Wiki](https://github.com/Promobot-education/robox/wiki)
